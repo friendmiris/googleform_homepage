@@ -74,15 +74,6 @@ export function TopBar({ children }) {
         </a>
         <div className="spacer" />
         {children}
-        <button
-          className="btn sm"
-          onClick={async () => {
-            await fetch('/api/auth', { method: 'DELETE' });
-            nav('/admin/login');
-          }}
-        >
-          로그아웃
-        </button>
       </div>
     </div>
   );
